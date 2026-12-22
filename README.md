@@ -1,5 +1,7 @@
 # Elegoo Rapid PETG — OrcaSlicer Filament Profile
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 A standalone, self-contained OrcaSlicer filament profile for **Elegoo Rapid PETG**, built for use on a **Snapmaker U1**.
 
 Values are sourced directly from OrcaSlicer's own bundled profile chain (`fdm_filament_common` → `fdm_filament_pet` → `Elegoo PETG @base` → `Elegoo Rapid PETG @System`), flattened into one file with no dependency on the Elegoo vendor profile being installed — so it imports cleanly regardless of which printer vendors you have enabled.
